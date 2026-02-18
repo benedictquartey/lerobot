@@ -1,0 +1,79 @@
+# Skill config for pack_cubes dataset
+# Predicates use grounded PDDL format: predicate_name(object_name)
+#
+# Task phases:
+#   Phase 1 - Align: Pick each cube from start area, place in its colour region
+#   Phase 2 - Pack:  Pick each aligned cube, place into the container
+
+demo_subskills:
+
+  # Phase 1: Align cubes to their colour regions
+
+  align_red:
+    goal_state_in_demo:
+      - "in_start_area(yellow_cube)"
+      - "in_start_area(orange_cube)"
+      - "in_start_area(green_cube)"
+      - "aligned(red_cube)"
+
+  # align_green:
+  #   goal_state_in_demo:
+  #     - "aligned(red_cube)"
+  #     - "aligned(yellow_cube)"
+  #     - "aligned(orange_cube)"
+  #     - "aligned(green_cube)"
+
+  # align_yellow:
+  #   goal_state_in_demo:
+  #     - "in_start_area(green_cube)"
+  #     - "in_start_area(orange_cube)"
+  #     - "aligned(red_cube)"
+  #     - "aligned(yellow_cube)"
+
+  # align_orange:
+  #   goal_state_in_demo:
+  #     - "in_start_area(green_cube)"
+  #     - "aligned(red_cube)"
+  #     - "aligned(yellow_cube)"
+  #     - "aligned(orange_cube)"
+      
+
+  # Phase 2: Pack aligned cubes into the container
+
+  # pack_red:
+  #   goal_state_in_demo:
+  #     - "in_container(red_cube)"
+  #     - "not aligned(red_cube)"
+  #     - "not in_start_area(red_cube)"
+
+  # pack_green:
+  #   goal_state_in_demo:
+  #     - "in_container(green_cube)"
+  #     - "not aligned(green_cube)"
+  #     - "not in_start_area(green_cube)"
+
+  # pack_yellow:
+  #   goal_state_in_demo:
+  #     - "in_container(yellow_cube)"
+  #     - "not aligned(yellow_cube)"
+  #     - "not in_start_area(yellow_cube)"
+
+  # pack_orange:
+  #   goal_state_in_demo:
+  #     - "in_container(orange_cube)"
+  #     - "not aligned(orange_cube)"
+  #     - "not in_start_area(orange_cube)"
+
+# Skill compositions (full task sequence in fixed order)
+compositions:
+  full_task:
+    segment_sequence:
+      - "align_red"
+      - "align_yellow"
+      - "align_orange"
+      - "align_green"
+      # - "pack_red"
+      # - "pack_green"
+      # - "pack_yellow"
+      # - "pack_orange"
+    reversed_segments: []

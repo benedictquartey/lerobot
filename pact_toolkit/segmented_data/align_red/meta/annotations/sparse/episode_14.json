@@ -1,0 +1,109 @@
+{
+  "0": [
+    "in_start_area(green_cube)",
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "aligned(orange_cube)"
+  ],
+  "56": [
+    "in_start_area(green_cube)",
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "aligned(orange_cube)",
+    "holding(green_cube)"
+  ],
+  "83": [
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "aligned(orange_cube)",
+    "holding(green_cube)"
+  ],
+  "196": [
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "aligned(orange_cube)",
+    "aligned(green_cube)"
+  ],
+  "427": [
+    "in_start_area(red_cube)",
+    "in_start_area(green_cube)",
+    "in_start_area(yellow_cube)",
+    "in_start_area(orange_cube)"
+  ],
+  "787": [
+    "in_start_area(red_cube)",
+    "in_start_area(green_cube)",
+    "in_start_area(yellow_cube)",
+    "in_start_area(orange_cube)",
+    "holding(red_cube)"
+  ],
+  "817": [
+    "in_start_area(green_cube)",
+    "in_start_area(yellow_cube)",
+    "in_start_area(orange_cube)",
+    "holding(red_cube)"
+  ],
+  "911": [
+    "in_start_area(green_cube)",
+    "in_start_area(yellow_cube)",
+    "in_start_area(orange_cube)",
+    "aligned(red_cube)"
+  ],
+  "1094": [
+    "in_start_area(green_cube)",
+    "in_start_area(yellow_cube)",
+    "in_start_area(orange_cube)",
+    "aligned(red_cube)",
+    "holding(yellow_cube)"
+  ],
+  "1123": [
+    "in_start_area(green_cube)",
+    "in_start_area(orange_cube)",
+    "aligned(red_cube)",
+    "holding(yellow_cube)"
+  ],
+  "1226": [
+    "in_start_area(green_cube)",
+    "in_start_area(orange_cube)",
+    "aligned(red_cube)",
+    "aligned(yellow_cube)"
+  ],
+  "1423": [
+    "in_start_area(green_cube)",
+    "in_start_area(orange_cube)",
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "holding(orange_cube)"
+  ],
+  "1449": [
+    "in_start_area(green_cube)",
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "holding(orange_cube)"
+  ],
+  "1564": [
+    "in_start_area(green_cube)",
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "aligned(orange_cube)"
+  ],
+  "1721": [
+    "in_start_area(green_cube)",
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "aligned(orange_cube)",
+    "holding(green_cube)"
+  ],
+  "1741": [
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "aligned(orange_cube)",
+    "holding(green_cube)"
+  ],
+  "1878": [
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "aligned(orange_cube)",
+    "aligned(green_cube)"
+  ]
+}

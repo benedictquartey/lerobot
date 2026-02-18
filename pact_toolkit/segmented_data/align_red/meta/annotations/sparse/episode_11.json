@@ -1,0 +1,109 @@
+{
+  "0": [
+    "in_start_area(red_cube)",
+    "in_start_area(green_cube)",
+    "in_start_area(yellow_cube)",
+    "in_start_area(orange_cube)"
+  ],
+  "109": [
+    "in_start_area(red_cube)",
+    "in_start_area(green_cube)",
+    "in_start_area(yellow_cube)",
+    "in_start_area(orange_cube)",
+    "holding(red_cube)"
+  ],
+  "138": [
+    "in_start_area(green_cube)",
+    "in_start_area(yellow_cube)",
+    "in_start_area(orange_cube)",
+    "holding(red_cube)"
+  ],
+  "288": [
+    "in_start_area(green_cube)",
+    "in_start_area(yellow_cube)",
+    "in_start_area(orange_cube)",
+    "aligned(red_cube)"
+  ],
+  "436": [
+    "in_start_area(green_cube)",
+    "in_start_area(yellow_cube)",
+    "in_start_area(orange_cube)",
+    "aligned(red_cube)",
+    "holding(yellow_cube)"
+  ],
+  "461": [
+    "in_start_area(green_cube)",
+    "in_start_area(orange_cube)",
+    "aligned(red_cube)",
+    "holding(yellow_cube)"
+  ],
+  "575": [
+    "in_start_area(green_cube)",
+    "in_start_area(orange_cube)",
+    "aligned(red_cube)",
+    "aligned(yellow_cube)"
+  ],
+  "764": [
+    "in_start_area(green_cube)",
+    "in_start_area(orange_cube)",
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "holding(orange_cube)"
+  ],
+  "787": [
+    "in_start_area(green_cube)",
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "holding(orange_cube)"
+  ],
+  "915": [
+    "in_start_area(green_cube)",
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "aligned(orange_cube)"
+  ],
+  "1055": [
+    "in_start_area(green_cube)",
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "aligned(orange_cube)",
+    "holding(green_cube)"
+  ],
+  "1068": [
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "aligned(orange_cube)",
+    "holding(green_cube)"
+  ],
+  "1200": [
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "aligned(orange_cube)",
+    "aligned(green_cube)"
+  ],
+  "1374": [
+    "in_start_area(red_cube)",
+    "in_start_area(green_cube)",
+    "in_start_area(yellow_cube)",
+    "in_start_area(orange_cube)"
+  ],
+  "1782": [
+    "in_start_area(red_cube)",
+    "in_start_area(green_cube)",
+    "in_start_area(yellow_cube)",
+    "in_start_area(orange_cube)",
+    "holding(red_cube)"
+  ],
+  "1796": [
+    "in_start_area(green_cube)",
+    "in_start_area(yellow_cube)",
+    "in_start_area(orange_cube)",
+    "holding(red_cube)"
+  ],
+  "1947": [
+    "in_start_area(green_cube)",
+    "in_start_area(yellow_cube)",
+    "in_start_area(orange_cube)",
+    "aligned(red_cube)"
+  ]
+}

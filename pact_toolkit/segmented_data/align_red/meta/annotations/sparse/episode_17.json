@@ -1,0 +1,96 @@
+{
+  "0": [
+    "in_start_area(yellow_cube)",
+    "in_start_area(green_cube)",
+    "in_start_area(red_cube)",
+    "in_start_area(orange_cube)"
+  ],
+  "120": [
+    "in_start_area(yellow_cube)",
+    "in_start_area(green_cube)",
+    "in_start_area(red_cube)",
+    "in_start_area(orange_cube)"
+  ],
+  "641": [
+    "in_start_area(yellow_cube)",
+    "in_start_area(green_cube)",
+    "in_start_area(red_cube)",
+    "in_start_area(orange_cube)",
+    "holding(red_cube)"
+  ],
+  "687": [
+    "in_start_area(yellow_cube)",
+    "in_start_area(green_cube)",
+    "in_start_area(orange_cube)",
+    "holding(red_cube)"
+  ],
+  "898": [
+    "in_start_area(yellow_cube)",
+    "in_start_area(green_cube)",
+    "in_start_area(orange_cube)",
+    "aligned(red_cube)"
+  ],
+  "1140": [
+    "in_start_area(yellow_cube)",
+    "in_start_area(green_cube)",
+    "in_start_area(orange_cube)",
+    "aligned(red_cube)",
+    "holding(yellow_cube)"
+  ],
+  "1168": [
+    "in_start_area(green_cube)",
+    "in_start_area(orange_cube)",
+    "aligned(red_cube)",
+    "holding(yellow_cube)"
+  ],
+  "1346": [
+    "in_start_area(green_cube)",
+    "in_start_area(orange_cube)",
+    "aligned(red_cube)",
+    "aligned(yellow_cube)"
+  ],
+  "1562": [
+    "in_start_area(green_cube)",
+    "in_start_area(orange_cube)",
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "holding(orange_cube)"
+  ],
+  "1601": [
+    "in_start_area(green_cube)",
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "holding(orange_cube)"
+  ],
+  "1732": [
+    "in_start_area(green_cube)",
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "aligned(orange_cube)"
+  ],
+  "1903": [
+    "in_start_area(green_cube)",
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "aligned(orange_cube)",
+    "holding(green_cube)"
+  ],
+  "1947": [
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "aligned(orange_cube)",
+    "holding(green_cube)"
+  ],
+  "2112": [
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "aligned(orange_cube)",
+    "aligned(green_cube)"
+  ],
+  "2250": [
+    "in_start_area(red_cube)",
+    "in_start_area(green_cube)",
+    "in_start_area(yellow_cube)",
+    "in_start_area(orange_cube)"
+  ]
+}

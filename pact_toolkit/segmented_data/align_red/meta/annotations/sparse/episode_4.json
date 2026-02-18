@@ -1,0 +1,84 @@
+{
+  "0": [
+    "in_start_area(red_cube)",
+    "in_start_area(green_cube)",
+    "in_start_area(yellow_cube)",
+    "in_start_area(orange_cube)"
+  ],
+  "404": [
+    "in_start_area(red_cube)",
+    "in_start_area(green_cube)",
+    "in_start_area(yellow_cube)",
+    "in_start_area(orange_cube)",
+    "holding(red_cube)"
+  ],
+  "428": [
+    "in_start_area(green_cube)",
+    "in_start_area(yellow_cube)",
+    "in_start_area(orange_cube)",
+    "holding(red_cube)"
+  ],
+  "615": [
+    "in_start_area(green_cube)",
+    "in_start_area(yellow_cube)",
+    "in_start_area(orange_cube)",
+    "aligned(red_cube)"
+  ],
+  "883": [
+    "in_start_area(green_cube)",
+    "in_start_area(yellow_cube)",
+    "in_start_area(orange_cube)",
+    "aligned(red_cube)",
+    "holding(yellow_cube)"
+  ],
+  "907": [
+    "in_start_area(green_cube)",
+    "in_start_area(orange_cube)",
+    "aligned(red_cube)",
+    "holding(yellow_cube)"
+  ],
+  "1024": [
+    "in_start_area(green_cube)",
+    "in_start_area(orange_cube)",
+    "aligned(red_cube)",
+    "aligned(yellow_cube)"
+  ],
+  "1148": [
+    "in_start_area(green_cube)",
+    "in_start_area(orange_cube)",
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "holding(orange_cube)"
+  ],
+  "1174": [
+    "in_start_area(green_cube)",
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "holding(orange_cube)"
+  ],
+  "1271": [
+    "in_start_area(green_cube)",
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "aligned(orange_cube)"
+  ],
+  "1390": [
+    "in_start_area(green_cube)",
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "aligned(orange_cube)",
+    "holding(green_cube)"
+  ],
+  "1405": [
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "aligned(orange_cube)",
+    "holding(green_cube)"
+  ],
+  "1539": [
+    "aligned(red_cube)",
+    "aligned(yellow_cube)",
+    "aligned(orange_cube)",
+    "aligned(green_cube)"
+  ]
+}

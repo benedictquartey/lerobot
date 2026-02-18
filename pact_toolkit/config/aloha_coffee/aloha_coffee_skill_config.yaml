@@ -1,0 +1,47 @@
+# Skill config for ALOHA coffee task
+# Bimanual manipulation: pick pod, open lid, insert pod, place cup
+
+demo_subskills:
+  pick_pod:
+    goal_state_in_demo:
+      - "picked(coffee_pod)"
+  
+  open_lid:
+    goal_state_in_demo:
+      - "open(machine_lid)"
+  
+  insert_pod:
+    goal_state_in_demo:
+      - "in_machine(coffee_pod)"
+  
+  pick_cup:
+    goal_state_in_demo:
+      - "picked(coffee_cup)"
+  
+  place_cup:
+    goal_state_in_demo:
+      - "in_machine(coffee_cup)"
+
+# Skill compositions (full task sequences)
+compositions:
+  prepare_coffee:
+    segment_sequence:
+      - "pick_pod"
+      - "open_lid"
+      - "insert_pod"
+      - "pick_cup"
+      - "place_cup"
+    reversed_segments: []
+  
+  insert_pod_sequence:
+    segment_sequence:
+      - "pick_pod"
+      - "open_lid"
+      - "insert_pod"
+    reversed_segments: []
+  
+  place_cup_sequence:
+    segment_sequence:
+      - "pick_cup"
+      - "place_cup"
+    reversed_segments: []

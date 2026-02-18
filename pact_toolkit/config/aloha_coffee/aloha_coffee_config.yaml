@@ -1,0 +1,21 @@
+# LeRobot Dataset Configuration - ALOHA Coffee Task
+# Bimanual robot inserting coffee pod and placing cup
+
+dataset_type: "lerobot"
+dataset_path: "../datasets/aloha_static_coffee"
+
+# Cameras (4 cameras on ALOHA)
+# cameras:
+#   - "observation.images.cam_high"
+#   - "observation.images.cam_low"
+#   - "observation.images.cam_left_wrist"
+#   - "observation.images.cam_right_wrist"
+
+# Predicate definitions from PDDL files
+pddl_domain: "config/aloha_coffee/aloha_coffee_domain.pddl"
+pddl_problem: "config/aloha_coffee/aloha_coffee_problem.pddl"
+
+# VLM settings (optional - for automated annotation)
+llm_model: "gpt-4o-2024-08-06"
+prompts_path: "config/prompts.yaml"
+incontext_examples_path: "incontext_learning/"

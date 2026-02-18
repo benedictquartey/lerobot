@@ -1,0 +1,29 @@
+# LeRobot Dataset Configuration
+# Use this config with the annotator/viewer apps for LeRobot datasets
+
+# Dataset type - tells the app to use LeRobot format
+dataset_type: "lerobot"
+
+# Path to LeRobot dataset root
+dataset_path: "../datasets/pick_cube"
+
+# Cameras to display (optional - auto-detected if not specified)
+# cameras:
+#   - "observation.images.hand_eye"
+
+# Predicate definitions from PDDL files
+pddl_domain: "config/pick_cube/pick_cube_domain.pddl"
+pddl_problem: "config/pick_cube/pick_cube_problem.pddl"
+
+# Alternative: Define predicates directly (uncomment to use instead of PDDL)
+# predicates:
+#   - "gripper_open"
+#   - "gripper_closed"
+#   - "near_cube"
+#   - "holding_cube"
+#   - "cube_placed"
+
+# VLM settings (optional - for automated annotation)
+llm_model: "gpt-4o-2024-08-06"
+prompts_path: "config/prompts.yaml"
+incontext_examples_path: "incontext_learning/"

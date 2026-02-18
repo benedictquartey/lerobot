@@ -1,0 +1,47 @@
+
+# Find port
+lerobot-find-port  
+
+# Follower arm calibration
+lerobot-calibrate --robot.type=so101_follower --robot.port=/dev/tty.usbmodem5AB01807441 --robot.id=benbot_follower_arm 
+
+# Leader arm calibration
+lerobot-calibrate --teleop.type=so101_leader --teleop.port=/dev/tty.usbmodem5AB01801561 --teleop.id=benbot_leader_arm
+
+
+# Teleoperation example
+lerobot-teleoperate \
+    --robot.type=so101_follower \
+    --robot.port=/dev/tty.usbmodem5AB01807441 \
+    --robot.id=benbot_follower_arm \
+    --teleop.type=so101_leader \
+    --teleop.port=/dev/tty.usbmodem5AB01801561 \
+    --teleop.id=benbot_leader_arm \
+    --robot.cameras='{ hand_eye: {type: opencv, index_or_path: 0, width: 640, height: 480, fps: 30}, front: {type: opencv, index_or_path: 1, width: 1920, height: 1080, fps: 30}}' \
+    --display_data=true
+
+
+# Finding Lerobot camera
+lerobot-find-cameras opencv # or realsense for Intel Realsense cameras
+
+
+# Run policy inference (bash script version)
+./my_scripts/run_policy.sh
+
+# Run policy inference (Python script with rich dashboard)
+python my_scripts/run_policy_inference.py              # Run with default duration (60s)
+python my_scripts/run_policy_inference.py --time 30    # Run for 30 seconds
+python my_scripts/run_policy_inference.py -t 120       # Run for 2 minutes
+
+# Train policy
+./my_scripts/train_policy.sh
+
+# Record dataset
+./my_scripts/record_dataset.sh
+
+# Docs for recording, replaying, training and running inference
+https://huggingface.co/docs/lerobot/il_robots?record=Command&teleoperate_koch_camera=Command&replay=Command
+
+
+# Async inference docs (use official CLI for async mode)
+https://huggingface.co/docs/lerobot/en/async

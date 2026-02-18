@@ -1,0 +1,49 @@
+{
+  "predicate_index_map": {
+    "in_start_area(red_cube)": 0,
+    "in_start_area(green_cube)": 1,
+    "in_start_area(yellow_cube)": 2,
+    "in_start_area(orange_cube)": 3,
+    "aligned(red_cube)": 4,
+    "aligned(green_cube)": 5,
+    "aligned(yellow_cube)": 6,
+    "aligned(orange_cube)": 7,
+    "in_container(red_cube)": 8,
+    "in_container(green_cube)": 9,
+    "in_container(yellow_cube)": 10,
+    "in_container(orange_cube)": 11,
+    "holding(red_cube)": 12,
+    "holding(green_cube)": 13,
+    "holding(yellow_cube)": 14,
+    "holding(orange_cube)": 15
+  },
+  "skill_index_map": {
+    "align_red_goalstep": 0,
+    "executing_align_red": 1
+  },
+  "base_skills": [
+    "align_red"
+  ],
+  "augmented_skills": [
+    "align_red_goalstep",
+    "executing_align_red"
+  ],
+  "predicate_list": [
+    "in_start_area(red_cube)",
+    "in_start_area(green_cube)",
+    "in_start_area(yellow_cube)",
+    "in_start_area(orange_cube)",
+    "aligned(red_cube)",
+    "aligned(green_cube)",
+    "aligned(yellow_cube)",
+    "aligned(orange_cube)",
+    "in_container(red_cube)",
+    "in_container(green_cube)",
+    "in_container(yellow_cube)",
+    "in_container(orange_cube)",
+    "holding(red_cube)",
+    "holding(green_cube)",
+    "holding(yellow_cube)",
+    "holding(orange_cube)"
+  ]
+}

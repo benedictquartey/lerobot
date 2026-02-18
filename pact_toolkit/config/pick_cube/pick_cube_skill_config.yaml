@@ -1,0 +1,27 @@
+# Skill config for pick_cube dataset
+# Predicates use grounded PDDL format: predicate_name(object_name)
+
+demo_subskills:
+  approach_cube:
+    goal_state_in_demo:
+      - "near(cube1)"
+      - "is_open(robot_gripper)"
+  
+  pick_cube:
+    goal_state_in_demo:
+      - "holding(cube1)"
+      - "is_closed(robot_gripper)"
+      - "near(cube1)"
+  
+  place_cube:
+    goal_state_in_demo:
+      - "placed(cube1)"
+
+# Optional: Define skill compositions (sequences of skills)
+# compositions:
+#   pick_and_place:
+#     segment_sequence:
+#       - "approach_cube"
+#       - "pick_cube"
+#       - "place_cube"
+#     reversed_segments: []
